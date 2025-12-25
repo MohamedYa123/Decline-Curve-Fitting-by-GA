@@ -1,0 +1,11 @@
+random
+math
+keyboard
+sys
+os
+matplotlib
+pandas
+pyperclip
+time
+numpy
+scipy
